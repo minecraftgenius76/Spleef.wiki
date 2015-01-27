@@ -2,6 +2,7 @@ Welcome to the MCPE Spleef wiki!
 Fully automate Spleef Arena for Minecraft Pocket Edition Server Pocketmine -Alpha 1.4. random generate equipments for players inside. That is right, FREE snowballs for every player :-)  
 
 screenshots
+![Inside Arena](https://raw.githubusercontent.com/minecraftgenius76/Spleef/master/images/IMG_1337.PNG)
 
 http://drive.google.com/file/d/0Bwv5MNjOZO-9UXZpWVJjZ084S0dVc25IcGVNV3RzNFo5TXBz/view?usp=sharing
 
