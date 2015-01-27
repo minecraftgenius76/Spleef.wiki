@@ -4,7 +4,6 @@ Fully automate Spleef Arena for Minecraft Pocket Edition Server Pocketmine -Alph
 screenshots
 
 Inside Arena
-http://drive.google.com/file/d/0Bwv5MNjOZO-9UXZpWVJjZ084S0dVc25IcGVNV3RzNFo5TXBz/view?usp=sharing
 ![Inside Arena](http://drive.google.com/file/d/0Bwv5MNjOZO-9UXZpWVJjZ084S0dVc25IcGVNV3RzNFo5TXBz/view?usp=sharing)
 
 http://drive.google.com/file/d/0Bwv5MNjOZO-9dUFYYmhScFZ4WGt3Q25UZ1o0RXJvbTlEd29B/view?usp=sharing
